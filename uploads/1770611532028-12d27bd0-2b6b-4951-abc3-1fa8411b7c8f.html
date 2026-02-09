@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Branching Image Coordinate Builder</title>
+<style>
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 20px;
+    background: #1e1e1e;
+    color: #e0e0e0;
+  }
+
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    background: #2d2d2d;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #444;
+    margin-bottom: 15px;
+  }
+
+  button {
+    background: #3a3a3a;
+    color: white;
+    border: 1px solid #555;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  button:hover { background: #505050; }
+  button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+  #coords-display {
+    font-family: monospace;
+    color: #0f0;
+    margin-left: auto;
+    background: #000;
+    padding: 4px 8px;
+    border-radius: 4px;
+  }
+
+  #workspace {
+    position: relative;
+    border: 2px solid #444;
+    background: #333;
+    width: 98vw;
+    height: 70vh;
+    overflow: auto; 
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+  }
+
+  canvas {
+    cursor: crosshair;
+    display: block;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  }
+
+  #output-area {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  textarea {
+    width: 100%;
+    height: 150px;
+    background: #2d2d2d;
+    color: #00ff00;
+    border: 1px solid #444;
+    padding: 10px;
+    font-family: monospace;
+    white-space: pre; 
+  }
+  
+  .instructions {
+      font-size: 0.9em;
+      color: #aaa;
+      margin-left: 10px;
+  }
+</style>
+</head>
+
+<body>
+
+<h3>Image Path Builder (with Branching)</h3>
+
+<div class="toolbar">
+  <input type="file" id="upload" accept="image/png, image/jpeg" />
+  
+  <button id="btn-undo" disabled>Undo</button>
+  <button id="btn-clear">Clear All</button>
+  <button id="btn-copy" style="background: #005a9e;">Copy JSON</button>
+
+  <span class="instructions">Click existing node to select/branch.</span>
+  <div id="coords-display">x: 0, y: 0</div>
+</div>
+
+<div id="workspace">
+  <canvas id="mainCanvas"></canvas>
+  <div id="placeholder" style="padding: 50px;">Upload a PNG or JPG to begin.</div>
+</div>
+
+<div id="output-area">
+  <label>Output Data (Array of Paths):</label>
+  <textarea id="json-output" readonly></textarea>
+</div>
+
+<script>
+/* --- APP STATE --- */
+const state = {
+  nodes: [],        
+  connections: [],  
+  activeNodeId: null, 
+  nextNodeId: 1,
+  img: null
+};
+
+let historyStack = [];
+
+/* --- DOM ELEMENTS --- */
+const upload = document.getElementById('upload');
+const canvas = document.getElementById('mainCanvas');
+const ctx = canvas.getContext('2d');
+const output = document.getElementById('json-output');
+const placeholder = document.getElementById('placeholder');
+const coords = document.getElementById('coords-display');
+
+/* --- EVENT LISTENERS --- */
+
+upload.addEventListener('change', (e) => {
+  const file = e.target.files[0];
+  if (!file) return;
+
+  const reader = new FileReader();
+  reader.onload = (event) => {
+    state.img = new Image();
+    state.img.onload = () => {
+      canvas.width = state.img.width;
+      canvas.height = state.img.height;
+      placeholder.style.display = 'none';
+      resetState();
+    };
+    state.img.src = event.target.result;
+  };
+  reader.readAsDataURL(file);
+});
+
+canvas.addEventListener('mousemove', (e) => {
+  const rect = canvas.getBoundingClientRect();
+  const x = Math.round(e.clientX - rect.left);
+  const y = Math.round(e.clientY - rect.top);
+  coords.textContent = `x: ${x}, y: ${y}`;
+});
+
+canvas.addEventListener('click', (e) => {
+  if (!state.img) return;
+  const rect = canvas.getBoundingClientRect();
+  const x = Math.round(e.clientX - rect.left);
+  const y = Math.round(e.clientY - rect.top);
+  
+  handleCanvasClick(x, y);
+});
+
+document.getElementById('btn-undo').addEventListener('click', undo);
+document.getElementById('btn-clear').addEventListener('click', () => {
+  if(confirm("Clear everything?")) resetState();
+});
+
+document.getElementById('btn-copy').addEventListener('click', () => {
+  output.select();
+  document.execCommand('copy');
+});
+
+/* --- CORE LOGIC --- */
+
+function handleCanvasClick(x, y) {
+  // 1. Check if clicking on an existing node (Hit Test)
+  // Threshold is 10 pixels
+  const existingNode = state.nodes.find(n => Math.hypot(n.x - x, n.y - y) < 10);
+
+  if (existingNode) {
+    // Just select the node, don't create new one
+    state.activeNodeId = existingNode.id;
+    render();
+    return;
+  }
+
+  // 2. If not existing, create new node
+  addNode(x, y);
+}
+
+function addNode(x, y) {
+  const newNode = { id: state.nextNodeId++, x, y };
+  state.nodes.push(newNode);
+  
+  // Connect from active node if one exists
+  if (state.activeNodeId !== null) {
+    state.connections.push({ fromId: state.activeNodeId, toId: newNode.id });
+  }
+
+  state.activeNodeId = newNode.id;
+  saveHistory();
+  render();
+}
+
+function render() {
+  if (!state.img) return;
+
+  // 1. Draw Background
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  ctx.drawImage(state.img, 0, 0);
+
+  // 2. Draw Connections
+  ctx.strokeStyle = "red";
+  ctx.lineWidth = 2;
+  state.connections.forEach(conn => {
+    const from = state.nodes.find(n => n.id === conn.fromId);
+    const to = state.nodes.find(n => n.id === conn.toId);
+    if (from && to) {
+      ctx.beginPath();
+      ctx.moveTo(from.x, from.y);
+      ctx.lineTo(to.x, to.y);
+      ctx.stroke();
+    }
+  });
+
+  // 3. Draw Nodes
+  state.nodes.forEach(node => {
+    // Active node is Blue, others Green
+    ctx.fillStyle = (node.id === state.activeNodeId) ? "#0078d4" : "#00ff00";
+    ctx.beginPath();
+    ctx.arc(node.x, node.y, 5, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.strokeStyle = "white";
+    ctx.lineWidth = 1;
+    ctx.stroke();
+  });
+
+  generateOutput();
+}
+
+function saveHistory() {
+  // We must save both nodes and connections to support branching undo
+  const snapshot = {
+    nodes: JSON.parse(JSON.stringify(state.nodes)),
+    connections: JSON.parse(JSON.stringify(state.connections)),
+    activeId: state.activeNodeId,
+    nextId: state.nextNodeId
+  };
+  historyStack.push(snapshot);
+  document.getElementById('btn-undo').disabled = historyStack.length <= 1;
+}
+
+function undo() {
+  if (historyStack.length > 1) {
+    historyStack.pop(); 
+    const prev = historyStack[historyStack.length - 1];
+    
+    // Restore full state
+    state.nodes = JSON.parse(JSON.stringify(prev.nodes));
+    state.connections = JSON.parse(JSON.stringify(prev.connections));
+    state.activeNodeId = prev.activeId;
+    state.nextNodeId = prev.nextId;
+    
+    render();
+  }
+}
+
+function resetState() {
+  state.nodes = [];
+  state.connections = [];
+  state.activeNodeId = null;
+  state.nextNodeId = 1;
+  historyStack = [];
+  saveHistory(); // Initial blank state
+  render();
+}
+
+// *** TREE PATH ALGORITHM ***
+function generateOutput() {
+  if (state.nodes.length === 0) {
+    output.value = "[]";
+    return;
+  }
+
+  // 1. Find all "Leaf" nodes (nodes that are destinations, but not origins of any connection)
+  // Actually, in a tree drawing, a leaf is simply a node that isn't a 'fromId' for anyone else.
+  const parentIds = new Set(state.connections.map(c => c.fromId));
+  const leaves = state.nodes.filter(n => !parentIds.has(n.id));
+
+  // If there are nodes but no connections, every node is a leaf (dots)
+  // If a node is isolated, it's also a leaf path of length 1
+  
+  const allPaths = [];
+
+  leaves.forEach(leaf => {
+    const path = [];
+    let current = leaf;
+
+    // Trace backwards from Leaf to Root
+    while (current) {
+      path.unshift({ x: current.x, y: current.y }); // Add to front
+      
+      // Find who connects TO current
+      const connection = state.connections.find(c => c.toId === current.id);
+      
+      if (connection) {
+        current = state.nodes.find(n => n.id === connection.fromId);
+      } else {
+        current = null; // Reached the root
+      }
+    }
+    allPaths.push(path);
+  });
+
+  // 2. Format Output (Array of Arrays)
+  // We construct the string manually to keep your 1-line-per-object format
+  const pathStrings = allPaths.map(path => {
+    const coordLines = path.map(p => `    { "x": ${p.x}, "y": ${p.y} }`);
+    return `  [\n${coordLines.join(",\n")}\n  ]`;
+  });
+
+  output.value = "[\n" + pathStrings.join(",\n") + "\n]";
+}
+
+</script>
+</body>
+</html>

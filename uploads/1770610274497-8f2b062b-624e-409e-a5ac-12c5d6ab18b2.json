@@ -1,0 +1,1652 @@
+{
+  "A1": {
+    "Class": "2A",
+    "CodeHindi": "ए-1",
+    "AllowMultiple": false
+  },
+  "A2": {
+    "Class": "2A",
+    "CodeHindi": "ए-2"
+  },
+  "A3": {
+    "Class": "2A",
+    "CodeHindi": "ए-3"
+  },
+  "A4": {
+    "Class": "2A",
+    "CodeHindi": "ए-4"
+  },
+  "A5": {
+    "Class": "2A",
+    "CodeHindi": "ए-5"
+  },
+  "A6": {
+    "Class": "2A",
+    "CodeHindi": "ए-6"
+  },
+  "A7": {
+    "Class": "2A",
+    "CodeHindi": "ए-7"
+  },
+  "A8": {
+    "Class": "2A",
+    "CodeHindi": "ए-8"
+  },
+  "A9": {
+    "Class": "2A",
+    "CodeHindi": "ए-9"
+  },
+  "A10": {
+    "Class": "2A",
+    "CodeHindi": "ए-10"
+  },
+  "A11": {
+    "Class": "2A",
+    "CodeHindi": "ए-11"
+  },
+  "A12": {
+    "Class": "2A",
+    "CodeHindi": "ए-12"
+  },
+  "A13": {
+    "Class": "2A",
+    "CodeHindi": "ए-13"
+  },
+  "A14": {
+    "Class": "2A",
+    "CodeHindi": "ए-14"
+  },
+  "A15": {
+    "Class": "2A",
+    "CodeHindi": "ए-15"
+  },
+  "A16": {
+    "Class": "2A",
+    "CodeHindi": "ए-16"
+  },
+  "A17": {
+    "Class": "2A",
+    "CodeHindi": "ए-17"
+  },
+  "A18": {
+    "Class": "2A",
+    "CodeHindi": "ए-18"
+  },
+  "A19": {
+    "Class": "2A",
+    "CodeHindi": "ए-19"
+  },
+  "A20": {
+    "Class": "2A",
+    "CodeHindi": "ए-20"
+  },
+  "AB1": {
+    "Class": "2A+3A",
+    "CodeHindi": "एबी-1"
+  },
+  "AB2": {
+    "Class": "2A+3A",
+    "CodeHindi": "एबी-2"
+  },
+  "AB3": {
+    "Class": "2A+3A",
+    "CodeHindi": "एबी-3"
+  },
+  "AB4": {
+    "Class": "2A+3A",
+    "CodeHindi": "एबी-4"
+  },
+  "AB5": {
+    "Class": "2A+3A",
+    "CodeHindi": "एबी-5"
+  },
+  "AB6": {
+    "Class": "2A+3A",
+    "CodeHindi": "एबी-6"
+  },
+  "AB7": {
+    "Class": "2A+3A",
+    "CodeHindi": "एबी-7"
+  },
+  "AB8": {
+    "Class": "2A+3A",
+    "CodeHindi": "एबी-8"
+  },
+  "AB9": {
+    "Class": "2A+3A",
+    "CodeHindi": "एबी-9"
+  },
+  "AB10": {
+    "Class": "2A+3A",
+    "CodeHindi": "एबी-10"
+  },
+  "AE1": {
+    "Class": "GEN",
+    "CodeHindi": "एई-1"
+  },
+  "AE2": {
+    "Class": "GEN",
+    "CodeHindi": "एई-2"
+  },
+  "AE3": {
+    "Class": "GEN",
+    "CodeHindi": "एई-3"
+  },
+  "AE4": {
+    "Class": "GEN",
+    "CodeHindi": "एई-4"
+  },
+  "AE5": {
+    "Class": "GEN",
+    "CodeHindi": "एई-5"
+  },
+  "AE6": {
+    "Class": "GEN",
+    "CodeHindi": "एई-6"
+  },
+  "AE7": {
+    "Class": "GEN",
+    "CodeHindi": "एई-7"
+  },
+  "AE8": {
+    "Class": "GEN",
+    "CodeHindi": "एई-8"
+  },
+  "AE9": {
+    "Class": "GEN",
+    "CodeHindi": "एई-9"
+  },
+  "AE10": {
+    "Class": "GEN",
+    "CodeHindi": "एई-10"
+  },
+  "B1": {
+    "Class": "3A",
+    "CodeHindi": "बी-1"
+  },
+  "B2": {
+    "Class": "3A",
+    "CodeHindi": "बी-2"
+  },
+  "B3": {
+    "Class": "3A",
+    "CodeHindi": "बी-3"
+  },
+  "B4": {
+    "Class": "3A",
+    "CodeHindi": "बी-4"
+  },
+  "B5": {
+    "Class": "3A",
+    "CodeHindi": "बी-5"
+  },
+  "B6": {
+    "Class": "3A",
+    "CodeHindi": "बी-6"
+  },
+  "B7": {
+    "Class": "3A",
+    "CodeHindi": "बी-7"
+  },
+  "B8": {
+    "Class": "3A",
+    "CodeHindi": "बी-8"
+  },
+  "B9": {
+    "Class": "3A",
+    "CodeHindi": "बी-9"
+  },
+  "B10": {
+    "Class": "3A",
+    "CodeHindi": "बी-10"
+  },
+  "B11": {
+    "Class": "3A",
+    "CodeHindi": "बी-11"
+  },
+  "B12": {
+    "Class": "3A",
+    "CodeHindi": "बी-12"
+  },
+  "B13": {
+    "Class": "3A",
+    "CodeHindi": "बी-13"
+  },
+  "B14": {
+    "Class": "3A",
+    "CodeHindi": "बी-14"
+  },
+  "B15": {
+    "Class": "3A",
+    "CodeHindi": "बी-15"
+  },
+  "B16": {
+    "Class": "3A",
+    "CodeHindi": "बी-16"
+  },
+  "B17": {
+    "Class": "3A",
+    "CodeHindi": "बी-17"
+  },
+  "B18": {
+    "Class": "3A",
+    "CodeHindi": "बी-18"
+  },
+  "B19": {
+    "Class": "3A",
+    "CodeHindi": "बी-19"
+  },
+  "B20": {
+    "Class": "3A",
+    "CodeHindi": "बी-20"
+  },
+  "BE1": {
+    "Class": "GEN",
+    "CodeHindi": "बीई-1",
+    "AllowMultiple": false
+  },
+  "BE2": {
+    "Class": "GEN",
+    "CodeHindi": "बीई-2",
+    "AllowMultiple": false
+  },
+  "BE3": {
+    "Class": "GEN",
+    "CodeHindi": "बीई-3",
+    "AllowMultiple": false
+  },
+  "BE4": {
+    "Class": "GEN",
+    "CodeHindi": "बीई-4",
+    "AllowMultiple": false
+  },
+  "BE5": {
+    "Class": "GEN",
+    "CodeHindi": "बीई-5",
+    "AllowMultiple": false
+  },
+  "BE6": {
+    "Class": "GEN",
+    "CodeHindi": "बीई-6",
+    "AllowMultiple": false
+  },
+  "BE7": {
+    "Class": "GEN",
+    "CodeHindi": "बीई-7",
+    "AllowMultiple": false
+  },
+  "BE8": {
+    "Class": "GEN",
+    "CodeHindi": "बीई-8",
+    "AllowMultiple": false
+  },
+  "BW": {
+    "Class": "BW",
+    "CodeHindi": "बे या "
+  },
+  "C1": {
+    "Class": "CC",
+    "CodeHindi": "सी-1"
+  },
+  "C2": {
+    "Class": "CC",
+    "CodeHindi": "सी-2"
+  },
+  "C3": {
+    "Class": "CC",
+    "CodeHindi": "सी-3"
+  },
+  "C4": {
+    "Class": "CC",
+    "CodeHindi": "सी-4"
+  },
+  "C5": {
+    "Class": "CC",
+    "CodeHindi": "सी-5"
+  },
+  "C6": {
+    "Class": "CC",
+    "CodeHindi": "सी-6"
+  },
+  "C7": {
+    "Class": "CC",
+    "CodeHindi": "सी-7"
+  },
+  "C8": {
+    "Class": "CC",
+    "CodeHindi": "सी-8"
+  },
+  "C9": {
+    "Class": "CC",
+    "CodeHindi": "सी-9"
+  },
+  "C10": {
+    "Class": "CC",
+    "CodeHindi": "सी-10"
+  },
+  "C11": {
+    "Class": "CC",
+    "CodeHindi": "सी-11"
+  },
+  "C12": {
+    "Class": "CC",
+    "CodeHindi": "सी-12"
+  },
+  "C13": {
+    "Class": "CC",
+    "CodeHindi": "सी-13"
+  },
+  "C14": {
+    "Class": "CC",
+    "CodeHindi": "सी-14"
+  },
+  "C15": {
+    "Class": "CC",
+    "CodeHindi": "सी-15"
+  },
+  "C16": {
+    "Class": "CC",
+    "CodeHindi": "सी-16"
+  },
+  "C17": {
+    "Class": "CC",
+    "CodeHindi": "सी-17"
+  },
+  "C18": {
+    "Class": "CC",
+    "CodeHindi": "सी-18"
+  },
+  "C19": {
+    "Class": "CC",
+    "CodeHindi": "सी-19"
+  },
+  "C20": {
+    "Class": "CC",
+    "CodeHindi": "सी-20"
+  },
+  "D1": {
+    "Class": "2S",
+    "CodeHindi": "डी-1"
+  },
+  "D2": {
+    "Class": "2S",
+    "CodeHindi": "डी-2"
+  },
+  "D3": {
+    "Class": "2S",
+    "CodeHindi": "डी-3"
+  },
+  "D4": {
+    "Class": "2S",
+    "CodeHindi": "डी-4"
+  },
+  "D5": {
+    "Class": "2S",
+    "CodeHindi": "डी-5"
+  },
+  "D6": {
+    "Class": "2S",
+    "CodeHindi": "डी-6"
+  },
+  "D7": {
+    "Class": "2S",
+    "CodeHindi": "डी-7"
+  },
+  "D8": {
+    "Class": "2S",
+    "CodeHindi": "डी-8"
+  },
+  "D9": {
+    "Class": "2S",
+    "CodeHindi": "डी-9"
+  },
+  "D10": {
+    "Class": "2S",
+    "CodeHindi": "डी-10"
+  },
+  "D11": {
+    "Class": "2S",
+    "CodeHindi": "डी-11"
+  },
+  "D12": {
+    "Class": "2S",
+    "CodeHindi": "डी-12"
+  },
+  "D13": {
+    "Class": "2S",
+    "CodeHindi": "डी-13"
+  },
+  "D14": {
+    "Class": "2S",
+    "CodeHindi": "डी-14"
+  },
+  "D15": {
+    "Class": "2S",
+    "CodeHindi": "डी-15"
+  },
+  "D16": {
+    "Class": "2S",
+    "CodeHindi": "डी-16"
+  },
+  "D17": {
+    "Class": "2S",
+    "CodeHindi": "डी-17"
+  },
+  "D18": {
+    "Class": "2S",
+    "CodeHindi": "डी-18"
+  },
+  "D19": {
+    "Class": "2S",
+    "CodeHindi": "डी-19"
+  },
+  "D20": {
+    "Class": "2S",
+    "CodeHindi": "डी-20"
+  },
+  "DC": {
+    "Class": "GEN",
+    "CodeHindi": "डीसी",
+    "AllowMultiple": false
+  },
+  "DL1": {
+    "Class": "2S",
+    "CodeHindi": "डीएल-1"
+  },
+  "DL2": {
+    "Class": "2S",
+    "CodeHindi": "डीएल-2"
+  },
+  "DL3": {
+    "Class": "2S",
+    "CodeHindi": "डीएल-3"
+  },
+  "DL4": {
+    "Class": "2S",
+    "CodeHindi": "डीएल-4"
+  },
+  "DL5": {
+    "Class": "2S",
+    "CodeHindi": "डीएल-5"
+  },
+  "E1": {
+    "Class": "EC",
+    "CodeHindi": "ई-1"
+  },
+  "E2": {
+    "Class": "EC",
+    "CodeHindi": "ई-2"
+  },
+  "E3": {
+    "Class": "EC",
+    "CodeHindi": "ई-3"
+  },
+  "E4": {
+    "Class": "EC",
+    "CodeHindi": "ई-4"
+  },
+  "E5": {
+    "Class": "EC",
+    "CodeHindi": "ई-5"
+  },
+  "E6": {
+    "Class": "EC",
+    "CodeHindi": "ई-6"
+  },
+  "E7": {
+    "Class": "EC",
+    "CodeHindi": "ई-7"
+  },
+  "E8": {
+    "Class": "EC",
+    "CodeHindi": "ई-8"
+  },
+  "E9": {
+    "Class": "EC",
+    "CodeHindi": "ई-9"
+  },
+  "E10": {
+    "Class": "EC",
+    "CodeHindi": "ई-10"
+  },
+  "E11": {
+    "Class": "EC",
+    "CodeHindi": "ई-11"
+  },
+  "E12": {
+    "Class": "EC",
+    "CodeHindi": "ई-12"
+  },
+  "E13": {
+    "Class": "EC",
+    "CodeHindi": "ई-13"
+  },
+  "E14": {
+    "Class": "EC",
+    "CodeHindi": "ई-14"
+  },
+  "E15": {
+    "Class": "EC",
+    "CodeHindi": "ई-15"
+  },
+  "E16": {
+    "Class": "EC",
+    "CodeHindi": "ई-16"
+  },
+  "E17": {
+    "Class": "EC",
+    "CodeHindi": "ई-17"
+  },
+  "E18": {
+    "Class": "EC",
+    "CodeHindi": "ई-18"
+  },
+  "E19": {
+    "Class": "EC",
+    "CodeHindi": "ई-19"
+  },
+  "E20": {
+    "Class": "EC",
+    "CodeHindi": "ई-20"
+  },
+  "EC1": {
+    "Class": "EC",
+    "CodeHindi": "ईसी-1"
+  },
+  "EC2": {
+    "Class": "EC",
+    "CodeHindi": "ईसी-2"
+  },
+  "EC3": {
+    "Class": "EC",
+    "CodeHindi": "ईसी-3"
+  },
+  "EC4": {
+    "Class": "EC",
+    "CodeHindi": "ईसी-4"
+  },
+  "EC5": {
+    "Class": "EC",
+    "CodeHindi": "ईसी-5"
+  },
+  "EC6": {
+    "Class": "EC",
+    "CodeHindi": "ईसी-6"
+  },
+  "EC7": {
+    "Class": "EC",
+    "CodeHindi": "ईसी-7"
+  },
+  "EC8": {
+    "Class": "EC",
+    "CodeHindi": "ईसी-8"
+  },
+  "EC9": {
+    "Class": "EC",
+    "CodeHindi": "ईसी-9"
+  },
+  "EC10": {
+    "Class": "EC",
+    "CodeHindi": "ईसी-10"
+  },
+  "EC11": {
+    "Class": "EC",
+    "CodeHindi": "ईसी-1"
+  },
+  "EC12": {
+    "Class": "EC",
+    "CodeHindi": "ईसी-1"
+  },
+  "EC13": {
+    "Class": "EC",
+    "CodeHindi": "ईसी-1"
+  },
+  "EC14": {
+    "Class": "EC",
+    "CodeHindi": "ईसी-1"
+  },
+  "EC15": {
+    "Class": "EC",
+    "CodeHindi": "ईसी-1"
+  },
+  "ENG": {
+    "Class": "ENG",
+    "CodeHindi": "इंजन",
+    "AllowMultiple": true
+  },
+  "EOG": {
+    "Class": "EOG",
+    "CodeHindi": "ईओजी",
+    "AllowMultiple": true
+  },
+  "ES1": {
+    "Class": "SL",
+    "CodeHindi": "ईएस-1"
+  },
+  "ES2": {
+    "Class": "SL",
+    "CodeHindi": "ईएस-2"
+  },
+  "ES3": {
+    "Class": "SL",
+    "CodeHindi": "ईएस-3"
+  },
+  "ES4": {
+    "Class": "SL",
+    "CodeHindi": "ईएस-4"
+  },
+  "ES5": {
+    "Class": "SL",
+    "CodeHindi": "ईएस-5"
+  },
+  "EV1": {
+    "Class": "EV",
+    "CodeHindi": "ईवी-1"
+  },
+  "EX1": {
+    "Class": "EX",
+    "CodeHindi": "ईएक्स-1"
+  },
+  "EX2": {
+    "Class": "EX",
+    "CodeHindi": "ईएक्स-2"
+  },
+  "EX3": {
+    "Class": "EX",
+    "CodeHindi": "ईएक्स-3"
+  },
+  "EX4": {
+    "Class": "EX",
+    "CodeHindi": "ईएक्स-4"
+  },
+  "EX5": {
+    "Class": "EX",
+    "CodeHindi": "ईएक्स-5"
+  },
+  "EX6": {
+    "Class": "EX",
+    "CodeHindi": "ईएक्स-6"
+  },
+  "EX7": {
+    "Class": "EX",
+    "CodeHindi": "ईएक्स-7"
+  },
+  "EX8": {
+    "Class": "EX",
+    "CodeHindi": "ईएक्स-8"
+  },
+  "EX9": {
+    "Class": "EX",
+    "CodeHindi": "ईएक्स-9"
+  },
+  "EX10": {
+    "Class": "EX",
+    "CodeHindi": "ईएक्स-10"
+  },
+  "F1": {
+    "Class": "FC",
+    "CodeHindi": "एफ-1"
+  },
+  "F2": {
+    "Class": "FC",
+    "CodeHindi": "एफ-2"
+  },
+  "F3": {
+    "Class": "FC",
+    "CodeHindi": "एफ-3"
+  },
+  "F4": {
+    "Class": "FC",
+    "CodeHindi": "एफ-4"
+  },
+  "F5": {
+    "Class": "FC",
+    "CodeHindi": "एफ-5"
+  },
+  "F6": {
+    "Class": "FC",
+    "CodeHindi": "एफ-6"
+  },
+  "F7": {
+    "Class": "FC",
+    "CodeHindi": "एफ-7"
+  },
+  "F8": {
+    "Class": "FC",
+    "CodeHindi": "एफ-8"
+  },
+  "F9": {
+    "Class": "FC",
+    "CodeHindi": "एफ-9"
+  },
+  "FS": {
+    "Class": "GEN",
+    "CodeHindi": "एफएस"
+  },
+  "FS1": {
+    "Class": "GEN",
+    "CodeHindi": "एफएस-1"
+  },
+  "FS2": {
+    "Class": "GEN",
+    "CodeHindi": "एफएस-2"
+  },
+  "FS3": {
+    "Class": "GEN",
+    "CodeHindi": "एफएस-3"
+  },
+  "FS4": {
+    "Class": "GEN",
+    "CodeHindi": "एफएस-4"
+  },
+  "FS5": {
+    "Class": "GEN",
+    "CodeHindi": "एफएस-5"
+  },
+  "FS6": {
+    "Class": "GEN",
+    "CodeHindi": "एफएस-6"
+  },
+  "FS7": {
+    "Class": "GEN",
+    "CodeHindi": "एफएस-7"
+  },
+  "FS8": {
+    "Class": "GEN",
+    "CodeHindi": "एफएस-8"
+  },
+  "FS9": {
+    "Class": "GEN",
+    "CodeHindi": "एफएस-9"
+  },
+  "FS10": {
+    "Class": "GEN",
+    "CodeHindi": "एफएस-10"
+  },
+  "G": {
+    "Class": "3A",
+    "CodeHindi": "जी"
+  },
+  "G1": {
+    "Class": "3A",
+    "CodeHindi": "जी-1"
+  },
+  "G2": {
+    "Class": "3A",
+    "CodeHindi": "जी-2"
+  },
+  "G3": {
+    "Class": "3A",
+    "CodeHindi": "जी-3"
+  },
+  "G4": {
+    "Class": "3A",
+    "CodeHindi": "जी-4"
+  },
+  "G5": {
+    "Class": "3A",
+    "CodeHindi": "जी-5"
+  },
+  "G6": {
+    "Class": "3A",
+    "CodeHindi": "जी-6"
+  },
+  "G7": {
+    "Class": "3A",
+    "CodeHindi": "जी-7"
+  },
+  "G8": {
+    "Class": "3A",
+    "CodeHindi": "जी-8"
+  },
+  "G9": {
+    "Class": "3A",
+    "CodeHindi": "जी-9"
+  },
+  "G10": {
+    "Class": "3A",
+    "CodeHindi": "जी-10"
+  },
+  "G11": {
+    "Class": "3A",
+    "CodeHindi": "जी-11"
+  },
+  "G12": {
+    "Class": "3A",
+    "CodeHindi": "जी-12"
+  },
+  "G13": {
+    "Class": "3A",
+    "CodeHindi": "जी-13"
+  },
+  "G14": {
+    "Class": "3A",
+    "CodeHindi": "जी-14"
+  },
+  "G15": {
+    "Class": "3A",
+    "CodeHindi": "जी-15"
+  },
+  "GEN": {
+    "Class": "GEN",
+    "CodeHindi": "अना "
+  },
+  "GD1": {
+    "Class": "GEN",
+    "CodeHindi": "जीडी-1",
+    "AllowMultiple": false
+  },
+  "GD2": {
+    "Class": "GEN",
+    "CodeHindi": "जीडी-2",
+    "AllowMultiple": false
+  },
+  "GRD": {
+    "Class": "GRD",
+    "CodeHindi": "गार्ड"
+  },
+  "GS": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस"
+  },
+  "GS1": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-1"
+  },
+  "GS2": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-2"
+  },
+  "GS3": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-3"
+  },
+  "GS4": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-4"
+  },
+  "GS5": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-5"
+  },
+  "GS6": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-6"
+  },
+  "GS7": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-7"
+  },
+  "GS8": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-8"
+  },
+  "GS9": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-9"
+  },
+  "GS10": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-10"
+  },
+  "GS11": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-11"
+  },
+  "GS12": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-12"
+  },
+  "GS13": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-13"
+  },
+  "GS14": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-14"
+  },
+  "GS15": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-15"
+  },
+  "GS16": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-16"
+  },
+  "GS17": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-17"
+  },
+  "GS18": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-18"
+  },
+  "GS19": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-19"
+  },
+  "GS20": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-20"
+  },
+  "GS21": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-21"
+  },
+  "GS22": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-22"
+  },
+  "GS23": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-23"
+  },
+  "GS24": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-24"
+  },
+  "GS25": {
+    "Class": "GEN",
+    "CodeHindi": "जीएस-25"
+  },
+  "GV": {
+    "Class": "GEN",
+    "CodeHindi": "जीवी",
+    "AllowMultiple": false
+  },
+  "GV1": {
+    "Class": "GEN",
+    "CodeHindi": "जीवी-1",
+    "AllowMultiple": false
+  },
+  "H1": {
+    "Class": "1A",
+    "CodeHindi": "एच-1"
+  },
+  "H2": {
+    "Class": "1A",
+    "CodeHindi": "एच-2"
+  },
+  "H3": {
+    "Class": "1A",
+    "CodeHindi": "एच-3"
+  },
+  "H4": {
+    "Class": "1A",
+    "CodeHindi": "एच-4"
+  },
+  "H5": {
+    "Class": "1A",
+    "CodeHindi": "एच-5"
+  },
+  "H6": {
+    "Class": "1A",
+    "CodeHindi": "एच-6"
+  },
+  "H7": {
+    "Class": "1A",
+    "CodeHindi": "एच-7"
+  },
+  "H8": {
+    "Class": "1A",
+    "CodeHindi": "एच-8"
+  },
+  "H9": {
+    "Class": "1A",
+    "CodeHindi": "एच-9"
+  },
+  "H10": {
+    "Class": "1A",
+    "CodeHindi": "एच-10"
+  },
+  "HA1": {
+    "Class": "1A+2A",
+    "CodeHindi": "एचए-1"
+  },
+  "HA2": {
+    "Class": "1A+2A",
+    "CodeHindi": "एचए-2"
+  },
+  "HA3": {
+    "Class": "1A+2A",
+    "CodeHindi": "एचए-3"
+  },
+  "HA4": {
+    "Class": "1A+2A",
+    "CodeHindi": "एचए-4"
+  },
+  "HA5": {
+    "Class": "1A+2A",
+    "CodeHindi": "एचए-5"
+  },
+  "HA6": {
+    "Class": "1A+2A",
+    "CodeHindi": "एचए-6"
+  },
+  "HA7": {
+    "Class": "1A+2A",
+    "CodeHindi": "एचए-7"
+  },
+  "HA8": {
+    "Class": "1A+2A",
+    "CodeHindi": "एचए-8"
+  },
+  "HA9": {
+    "Class": "1A+2A",
+    "CodeHindi": "एचए-9"
+  },
+  "HA10": {
+    "Class": "1A+2A",
+    "CodeHindi": "एचए-10"
+  },
+  "HB1": {
+    "Class": "GEN",
+    "CodeHindi": "एचबी-1"
+  },
+  "HB2": {
+    "Class": "GEN",
+    "CodeHindi": "एचबी-2"
+  },
+  "HB3": {
+    "Class": "GEN",
+    "CodeHindi": "एचबी-3"
+  },
+  "HB4": {
+    "Class": "GEN",
+    "CodeHindi": "एचबी-4"
+  },
+  "HB5": {
+    "Class": "GEN",
+    "CodeHindi": "एचबी-5"
+  },
+  "HB6": {
+    "Class": "GEN",
+    "CodeHindi": "एचबी-6"
+  },
+  "HB7": {
+    "Class": "GEN",
+    "CodeHindi": "एचबी-7"
+  },
+  "HB8": {
+    "Class": "GEN",
+    "CodeHindi": "एचबी-8"
+  },
+  "HB9": {
+    "Class": "GEN",
+    "CodeHindi": "एचबी-9"
+  },
+  "HB10": {
+    "Class": "GEN",
+    "CodeHindi": "एचबी-10"
+  },
+  "HCP": {
+    "Class": "HCP",
+    "CodeHindi": "एचसीपी"
+  },
+  "HP": {
+    "Class": "GEN",
+    "CodeHindi": "एचपी-",
+    "AllowMultiple": false
+  },
+  "HP1": {
+    "Class": "GEN",
+    "CodeHindi": "एचपी-1",
+    "AllowMultiple": false
+  },
+  "HP2": {
+    "Class": "GEN",
+    "CodeHindi": "एचपी-2",
+    "AllowMultiple": false
+  },
+  "HPGS": {
+    "Class": "GEN",
+    "CodeHindi": "एचपीजीएस",
+    "AllowMultiple": false
+  },
+  "J1": {
+    "Class": "CC",
+    "CodeHindi": "जे-1"
+  },
+  "J2": {
+    "Class": "CC",
+    "CodeHindi": "जे-2"
+  },
+  "J3": {
+    "Class": "CC",
+    "CodeHindi": "जे-3"
+  },
+  "J4": {
+    "Class": "CC",
+    "CodeHindi": "जे-4"
+  },
+  "J5": {
+    "Class": "CC",
+    "CodeHindi": "जे-5"
+  },
+  "J6": {
+    "Class": "CC",
+    "CodeHindi": "जे-6"
+  },
+  "J7": {
+    "Class": "CC",
+    "CodeHindi": "जे-7"
+  },
+  "J8": {
+    "Class": "CC",
+    "CodeHindi": "जे-8"
+  },
+  "J9": {
+    "Class": "CC",
+    "CodeHindi": "जे-9"
+  },
+  "J10": {
+    "Class": "CC",
+    "CodeHindi": "जे-10"
+  },
+  "J11": {
+    "Class": "CC",
+    "CodeHindi": "जे-11"
+  },
+  "J12": {
+    "Class": "CC",
+    "CodeHindi": "जे-12"
+  },
+  "J13": {
+    "Class": "CC",
+    "CodeHindi": "जे-13"
+  },
+  "J14": {
+    "Class": "CC",
+    "CodeHindi": "जे-14"
+  },
+  "J15": {
+    "Class": "CC",
+    "CodeHindi": "जे-15"
+  },
+  "K": {
+    "Class": "EA",
+    "CodeHindi": "के-1"
+  },
+  "K1": {
+    "Class": "EA",
+    "CodeHindi": "के-1"
+  },
+  "K2": {
+    "Class": "EA",
+    "CodeHindi": "के-2"
+  },
+  "K3": {
+    "Class": "EA",
+    "CodeHindi": "के-3"
+  },
+  "L1": {
+    "Class": "GEN",
+    "CodeHindi": "एल-1"
+  },
+  "L2": {
+    "Class": "GEN",
+    "CodeHindi": "एल-2"
+  },
+  "L3": {
+    "Class": "GEN",
+    "CodeHindi": "एल-3"
+  },
+  "L4": {
+    "Class": "GEN",
+    "CodeHindi": "एल-4"
+  },
+  "L5": {
+    "Class": "GEN",
+    "CodeHindi": "एल-5"
+  },
+  "L6": {
+    "Class": "GEN",
+    "CodeHindi": "एल-6"
+  },
+  "L7": {
+    "Class": "GEN",
+    "CodeHindi": "एल-7"
+  },
+  "L8": {
+    "Class": "GEN",
+    "CodeHindi": "एल-8"
+  },
+  "L9": {
+    "Class": "GEN",
+    "CodeHindi": "एल-9"
+  },
+  "L10": {
+    "Class": "GEN",
+    "CodeHindi": "एल-10"
+  },
+  "LD": {
+    "Class": "LD",
+    "CodeHindi": "महिला"
+  },
+  "LD1": {
+    "Class": "LD",
+    "CodeHindi": "महिला-1/एलडी-1"
+  },
+  "LD2": {
+    "Class": "LD",
+    "CodeHindi": "महिला-2/एलडी-2"
+  },
+  "LDHP": {
+    "Class": "GEN",
+    "CodeHindi": "एलडीएचपी",
+    "AllowMultiple": false
+  },
+  "LR": {
+    "Class": "LR",
+    "CodeHindi": "एलआर"
+  },
+  "LRD": {
+    "Class": "GEN",
+    "CodeHindi": "एलआरडी",
+    "AllowMultiple": false
+  },
+  "LDS": {
+    "Class": "LDS",
+    "CodeHindi": "महिला"
+  },
+  "LPR": {
+    "Class": "LPR",
+    "CodeHindi": "एलपीआर"
+  },
+  "M1": {
+    "Class": "3E",
+    "CodeHindi": "एम-1"
+  },
+  "M2": {
+    "Class": "3E",
+    "CodeHindi": "एम-2"
+  },
+  "M3": {
+    "Class": "3E",
+    "CodeHindi": "एम-3"
+  },
+  "M4": {
+    "Class": "3E",
+    "CodeHindi": "एम-4"
+  },
+  "M5": {
+    "Class": "3E",
+    "CodeHindi": "एम-5"
+  },
+  "M6": {
+    "Class": "3E",
+    "CodeHindi": "एम-6"
+  },
+  "M7": {
+    "Class": "3E",
+    "CodeHindi": "एम-7"
+  },
+  "M8": {
+    "Class": "3E",
+    "CodeHindi": "एम-8"
+  },
+  "M9": {
+    "Class": "3E",
+    "CodeHindi": "एम-9"
+  },
+  "M10": {
+    "Class": "3E",
+    "CodeHindi": "एम-10"
+  },
+  "MIL": {
+    "Class": "MIL",
+    "CodeHindi": "एमआयएल / मी यान",
+    "AllowMultiple": true
+  },
+  "ML": {
+    "Class": "GEN",
+    "CodeHindi": "एमएल",
+    "AllowMultiple": false
+  },
+  "MST1": {
+    "Class": "GEN",
+    "CodeHindi": "एमएसटी-1",
+    "AllowMultiple": false
+  },
+  "MST2": {
+    "Class": "GEN",
+    "CodeHindi": "एफएसटी-2",
+    "AllowMultiple": false
+  },
+  "MST3": {
+    "Class": "GEN",
+    "CodeHindi": "एफएसटी-3",
+    "AllowMultiple": false
+  },
+  "MST4": {
+    "Class": "GEN",
+    "CodeHindi": "एफएसटी-4",
+    "AllowMultiple": false
+  },
+  "MST5": {
+    "Class": "GEN",
+    "CodeHindi": "एफएसटी-5",
+    "AllowMultiple": false
+  },
+  "MST6": {
+    "Class": "GEN",
+    "CodeHindi": "एफएसटी-6",
+    "AllowMultiple": false
+  },
+  "MST7": {
+    "Class": "GEN",
+    "CodeHindi": "एफएसटी-7",
+    "AllowMultiple": false
+  },
+  "MST8": {
+    "Class": "GEN",
+    "CodeHindi": "एफएसटी-8",
+    "AllowMultiple": false
+  },
+  "MST9": {
+    "Class": "GEN",
+    "CodeHindi": "एफएसटी-9",
+    "AllowMultiple": false
+  },
+  "MST10": {
+    "Class": "GEN",
+    "CodeHindi": "एफएसटी-10",
+    "AllowMultiple": false
+  },
+  "MTC": {
+    "Class": "GEN",
+    "CodeHindi": "एमटीसी",
+    "AllowMultiple": false
+  },
+  "N1": {
+    "Class": "GEN",
+    "CodeHindi": "एन-1"
+  },
+  "N2": {
+    "Class": "GEN",
+    "CodeHindi": "एन-2"
+  },
+  "N3": {
+    "Class": "GEN",
+    "CodeHindi": "एन-3"
+  },
+  "N4": {
+    "Class": "GEN",
+    "CodeHindi": "एन-4"
+  },
+  "N5": {
+    "Class": "GEN",
+    "CodeHindi": "एन-5"
+  },
+  "N6": {
+    "Class": "GEN",
+    "CodeHindi": "एन-6"
+  },
+  "N7": {
+    "Class": "GEN",
+    "CodeHindi": "एन-7"
+  },
+  "N8": {
+    "Class": "GEN",
+    "CodeHindi": "एन-8"
+  },
+  "N9": {
+    "Class": "GEN",
+    "CodeHindi": "एन-9"
+  },
+  "N10": {
+    "Class": "GEN",
+    "CodeHindi": "एन-10"
+  },
+  "OCV": {
+    "Class": "OCV",
+    "CodeHindi": "ओसीव्ही"
+  },
+  "PART": {
+    "Class": "GEN",
+    "CodeHindi": "PART",
+    "AllowMultiple": false
+  },
+  "PC": {
+    "Class": "PC",
+    "CodeHindi": "भो या "
+  },
+  "PC1": {
+    "Class": "PC",
+    "CodeHindi": "भोया-1"
+  },
+  "PC2": {
+    "Class": "PC",
+    "CodeHindi": "भोया-2"
+  },
+  "PNVL": {
+    "Class": "GEN",
+    "CodeHindi": "पनवेल",
+    "AllowMultiple": false
+  },
+  "PWD": {
+    "Class": "PWD",
+    "CodeHindi": "दिव्यांग",
+    "AllowMultiple": true
+  },
+  "PWR": {
+    "Class": "GEN",
+    "CodeHindi": "पावर",
+    "AllowMultiple": false
+  },
+  "RA": {
+    "Class": "GEN",
+    "CodeHindi": "आरए",
+    "AllowMultiple": false
+  },
+  "RMS": {
+    "Class": "RMS",
+    "CodeHindi": "डाक",
+    "AllowMultiple": true
+  },
+  "RMS1": {
+    "Class": "RMS",
+    "CodeHindi": "डाक",
+    "AllowMultiple": true
+  },
+  "RMS2": {
+    "Class": "RMS",
+    "CodeHindi": "डाक",
+    "AllowMultiple": true
+  },
+  "S1": {
+    "Class": "SL",
+    "CodeHindi": "एस-1"
+  },
+  "S2": {
+    "Class": "SL",
+    "CodeHindi": "एस-2"
+  },
+  "S3": {
+    "Class": "SL",
+    "CodeHindi": "एस-3"
+  },
+  "S4": {
+    "Class": "SL",
+    "CodeHindi": "एस-4"
+  },
+  "S5": {
+    "Class": "SL",
+    "CodeHindi": "एस-5"
+  },
+  "S6": {
+    "Class": "SL",
+    "CodeHindi": "एस-6"
+  },
+  "S7": {
+    "Class": "SL",
+    "CodeHindi": "एस-7"
+  },
+  "S8": {
+    "Class": "SL",
+    "CodeHindi": "एस-8"
+  },
+  "S9": {
+    "Class": "SL",
+    "CodeHindi": "एस-9"
+  },
+  "S10": {
+    "Class": "SL",
+    "CodeHindi": "एस-10"
+  },
+  "S11": {
+    "Class": "SL",
+    "CodeHindi": "एस-11"
+  },
+  "S12": {
+    "Class": "SL",
+    "CodeHindi": "एस-12"
+  },
+  "S13": {
+    "Class": "SL",
+    "CodeHindi": "एस-13"
+  },
+  "S14": {
+    "Class": "SL",
+    "CodeHindi": "एस-14"
+  },
+  "S15": {
+    "Class": "SL",
+    "CodeHindi": "एस-15"
+  },
+  "SE1": {
+    "Class": "SL",
+    "CodeHindi": "एसई-1"
+  },
+  "SE2": {
+    "Class": "SL",
+    "CodeHindi": "एसई-2"
+  },
+  "SE3": {
+    "Class": "SL",
+    "CodeHindi": "एसई-3"
+  },
+  "SE4": {
+    "Class": "SL",
+    "CodeHindi": "एसई-4"
+  },
+  "SE5": {
+    "Class": "SL",
+    "CodeHindi": "एसई-5"
+  },
+  "SE6": {
+    "Class": "SL",
+    "CodeHindi": "एसई-6"
+  },
+  "SE7": {
+    "Class": "SL",
+    "CodeHindi": "एसई-7"
+  },
+  "SE8": {
+    "Class": "SL",
+    "CodeHindi": "एसई-8"
+  },
+  "SE9": {
+    "Class": "SL",
+    "CodeHindi": "एसई-9"
+  },
+  "SE10": {
+    "Class": "SL",
+    "CodeHindi": "एसई-10"
+  },
+  "SLR": {
+    "Class": "SLR",
+    "CodeHindi": "ज भान/एसएलआर",
+    "AllowMultiple": true
+  },
+  "SLRD": {
+    "Class": "SLRD",
+    "CodeHindi": "एसएलआरडी",
+    "AllowMultiple": true
+  },
+  "SR": {
+    "Class": "SRD",
+    "CodeHindi": "एसआर",
+    "AllowMultiple": true
+  },
+  "SRD": {
+    "Class": "SRD",
+    "CodeHindi": "एसआरडी",
+    "AllowMultiple": true
+  },
+  "SS1": {
+    "Class": "SL",
+    "CodeHindi": "एसएस-1"
+  },
+  "SS2": {
+    "Class": "SL",
+    "CodeHindi": "एसएस-2"
+  },
+  "SS3": {
+    "Class": "SL",
+    "CodeHindi": "एसएस-3"
+  },
+  "SS4": {
+    "Class": "SL",
+    "CodeHindi": "एसएस-4"
+  },
+  "SS5": {
+    "Class": "SL",
+    "CodeHindi": "एसएस-5"
+  },
+  "TEST": {
+    "Class": "TEST",
+    "CodeHindi": "टेस्ट",
+    "AllowMultiple": true
+  },
+  "TNA": {
+    "Class": "GEN",
+    "CodeHindi": "TNA",
+    "AllowMultiple": false
+  },
+  "TS": {
+    "Class": "GEN",
+    "CodeHindi": "टीएस",
+    "AllowMultiple": false
+  },
+  "VP": {
+    "Class": "VP",
+    "CodeHindi": "वी पी ",
+    "AllowMultiple": true
+  },
+  "VP1": {
+    "Class": "VP",
+    "CodeHindi": "वीपी-1",
+    "AllowMultiple": true
+  },
+  "VP2": {
+    "Class": "VP",
+    "CodeHindi": "वीपी-2",
+    "AllowMultiple": true
+  },
+  "VPH": {
+    "Class": "GEN",
+    "CodeHindi": "वीपीएच",
+    "AllowMultiple": false
+  },
+  "VPU": {
+    "Class": "GEN",
+    "CodeHindi": "वीपीयू",
+    "AllowMultiple": false
+  },
+  "SPECIAL PARTY BOGIE": {
+    "Class": "GEN",
+    "CodeHindi": "पार्टी PART",
+    "AllowMultiple": false
+  },
+  "PANTRY CAR": {
+    "Class": "GEN",
+    "CodeHindi": "पीसी",
+    "AllowMultiple": false
+  },
+  "TATKAL COACH": {
+    "Class": "GEN",
+    "CodeHindi": "टीएस",
+    "AllowMultiple": false
+  }
+}
